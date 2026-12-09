@@ -8,4 +8,4 @@ repository = "https://github.com/orlaya/lmd_zed"
 
 [grammars.lmd]
 repository = "https://github.com/orlaya/lmd_tree"
-commit = "94885a14ab55743c01fd46ab94530873bb7f70de"
+commit = "1927f09ecc6f3775485139ad2033a55795fcb912"
